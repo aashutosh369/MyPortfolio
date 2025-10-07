@@ -1,0 +1,45 @@
+.navContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    /* background-color: rebeccapurple; */
+    width: 100vw;
+    height: auto;
+    padding: 10px;
+    min-height: 70px;
+    border-bottom: 2px solid black;
+}
+
+.navContainer ul{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    gap: 10px;
+    /* background-color: red; */
+    color: rgb(166, 106, 45);
+    font-weight: 600;
+}
+.navContainer ul li{
+    list-style: none;
+    cursor: pointer;
+}
+.navContainer ul a:hover {
+     color: rgb(101, 63, 25);
+    text-decoration: underline 2px;
+}
+
+
+.navContainer h1{
+    font-size: 30px;
+    background: linear-gradient(to right, rgb(166, 106, 45) , rgb(75, 131, 120));
+    background-clip: text;
+    color: transparent;
+} 
+
+.active{
+    color: rgb(101, 63, 25);
+    text-decoration: underline 2px;
+    /* font-size: 16px; */
+}
